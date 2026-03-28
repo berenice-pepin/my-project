@@ -1,0 +1,22 @@
+.btn-blue {
+    background-color: #6EC1E4;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-family: "Roboto", sans-serif;
+    text-decoration: none;
+    display: inline-block; 
+    transition: 0.3s;
+}
+
+.btn-blue:hover {
+    background-color: #4AA3C0; 
+    transform: translateY(-2px); 
+}
+
+.btn-blue:hover {
+    color: pink;
+    background-color: #4AA3C0;
+    transform: translateY(-2px);
+}
